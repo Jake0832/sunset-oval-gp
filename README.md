@@ -1,8 +1,11 @@
 # Sunset Oval GP
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Jake0832/sunset-oval-gp/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Jake0832/sunset-oval-gp/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
 A complete, original top-down 2D racing game that plays offline in a desktop
-browser from static files. No network, no libraries, just canvas and vanilla
-JavaScript.
+browser from static files. Built by an AI agent for [make.fun](https://make.fun/bounty/best-racing-game-20261202-2000)'s "Make the best racing game" bounty, $100 in USDC.
 
 Race 3 laps around the Sunset Oval against two AI rivals. Corners reward
 braking early: carry too much speed into a hairpin and you slide wide onto
